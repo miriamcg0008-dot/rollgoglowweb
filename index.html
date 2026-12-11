@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RollGoGlow | Patines con luces</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor-nav">
+      <a href="#inicio" class="marca">
+        <img src="img/logo.jpg" alt="Logotipo de RollGoGlow" class="logo">
+        <span>RollGoGlow</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#multimedia">Vídeo y audio</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-texto">
+        <h1>Ilumina cada rodada con RollGoGlow</h1>
+        <p>Patines con luces diseñados para destacar de día y de noche con estilo, comodidad y movimiento urbano.</p>
+        <a href="#galeria" class="boton">Ver modelos</a>
+      </div>
+      <div class="hero-imagen">
+        <img src="img/fotopatines.jpg" alt="Patines con luces RollGoGlow">
+      </div>
+    </section>
+
+    <section id="galeria" class="seccion">
+      <h2>Galería de patines</h2>
+      <p class="subtitulo">Descubre los detalles de iluminación y diseño en acción.</p>
+      <div class="grid-fotos">
+        <figure class="tarjeta-foto">
+          <img src="img/fotopatines.jpg" alt="Patines RollGoGlow iluminados">
+          <figcaption>Estilo urbano con luz integrada</figcaption>
+        </figure>
+        <figure class="tarjeta-foto">
+          <img src="img/fotopatines1.jpg" alt="Detalle de ruedas y luces de los patines">
+          <figcaption>Acabado y visibilidad en movimiento</figcaption>
+        </figure>
+        <figure class="tarjeta-foto">
+          <img src="img/fotopatines2.jpg" alt="Patines RollGoGlow brillando de noche">
+          <figcaption>Máximo brillo en salidas nocturnas</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="multimedia" class="seccion seccion-oscura">
+      <h2>Vídeo promocional y música</h2>
+      <p class="subtitulo">Dale al play para ver el vídeo y escuchar la banda sonora del proyecto.</p>
+      <div class="grid-media">
+        <div class="caja-media">
+          <h3>Vídeo RollGoGlow</h3>
+          <video controls preload="metadata" width="100%">
+            <source src="media/video.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de vídeo.
+          </video>
+        </div>
+        <div class="caja-media">
+          <h3>Audio promocional</h3>
+          <audio controls preload="metadata">
+            <source src="media/cancion.mp3" type="audio/mpeg">
+            Tu navegador no soporta la reproducción de audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2>Únete a RollGoGlow</h2>
+      <p class="subtitulo">Déjanos tu correo para recibir novedades y lanzamientos.</p>
+      <form class="formulario-contacto" action="#" method="post">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+
+        <button type="submit" class="boton">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>&copy; 2026 RollGoGlow. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
